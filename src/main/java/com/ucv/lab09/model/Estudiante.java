@@ -1,8 +1,9 @@
 package com.ucv.lab09.model;
+
 import java.io.Serializable;
 import java.text.DecimalFormat;
 
-public abstract class Estudiante {
+public abstract class Estudiante implements Serializable, IConstantes {
 
     // ATRIBUTOS
     String codigo;
